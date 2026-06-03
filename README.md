@@ -1,6 +1,6 @@
 # 🔔 Alarm Clock CLI
 
-A Python CLI alarm clock built as part of a 30-minute build exercise.
+A Python CLI alarm clock
 
 ## Design Thinking (AI-assisted requirements refinement)
 
