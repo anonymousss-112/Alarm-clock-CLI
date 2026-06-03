@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Alarm Clock CLI — Bettr HQ Build Exercise
+Alarm Clock CLI 
 Author: Tiya Kansal
 """
 
